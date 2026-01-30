@@ -4,7 +4,7 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/huseyinbabal/microservices/payment/internal/application/core/domain"
+	"github.com/alessandrojunior1/microservices/payment/internal/application/core/domain"
 	"github.com/alessandrojunior1/microservices-proto/golang/payment"
 	log "github.com/sirupsen/logrus"
 	"google.golang.org/grpc/codes"

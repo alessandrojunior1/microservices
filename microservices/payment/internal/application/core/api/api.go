@@ -4,8 +4,8 @@ import (
 	"context"
 	"time"
 
-	"github.com/huseyinbabal/microservices/payment/internal/application/core/domain"
-	"github.com/huseyinbabal/microservices/payment/internal/ports"
+	"github.com/alessandrojunior1/microservices/payment/internal/application/core/domain"
+	"github.com/alessandrojunior1/microservices/payment/internal/ports"
 	"google.golang.org/grpc/codes"
 	"google.golang.org/grpc/status"
 )

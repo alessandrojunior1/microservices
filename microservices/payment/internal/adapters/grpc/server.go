@@ -5,8 +5,8 @@ import (
 	"log"
 	"net"
 
-	"github.com/huseyinbabal/microservices/payment/config"
-	"github.com/huseyinbabal/microservices/payment/internal/ports"
+	"github.com/alessandrojunior1/microservices/payment/config"
+	"github.com/alessandrojunior1/microservices/payment/internal/ports"
 	"github.com/alessandrojunior1/microservices-proto/golang/payment"
 	"google.golang.org/grpc/reflection"
 

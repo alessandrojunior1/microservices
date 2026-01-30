@@ -16,6 +16,8 @@ type Order struct {
 	CreatedAt  int64       `json:"created_at"`
 }
 
+
+
 func NewOrder(customerID int64, items []OrderItem) Order {
 	return Order{
 		CreatedAt:  time.Now().Unix(),
